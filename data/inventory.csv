@@ -1,0 +1,9 @@
+sku,product_name,category,on_hand_qty,reorder_point,avg_daily_demand,unit_cost
+P001,Wireless Mouse,Electronics,218,146,17.4,10.44
+P002,Keyboard,Electronics,189,130,11.6,18.56
+P003,USB-C Hub,Electronics,313,122,4.8,26.1
+P004,Office Chair,Furniture,184,92,6.1,72.5
+P005,Desk Lamp,Home,291,40,17.5,16.24
+P006,Notebook Pack,Stationery,428,135,10.2,3.77
+P007,Water Bottle,Home,343,67,13.1,8.12
+P008,Monitor Stand,Furniture,215,87,14.9,22.62
